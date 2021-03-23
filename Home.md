@@ -2,6 +2,8 @@ Benvinguts, benvingudes a la Practica1_952 wiki!
 
 # Pràctica 1: Web scraping
 
+***
+
 ### **Descripció**:
 
 La **Pràctica 1** es du a terme per a l'assignatura **Tipologia i cicle de vida de les dades**. 
@@ -24,10 +26,10 @@ L'objectiu d'aquesta activitat serà la creació d'un dataset a partir de les da
 <li> <b>Inspiració:</b> per què és interessant el conjunt de dades seleccionat? Quines preguntes es volen respondre? Comparar amb les anàlisis del punt anterior. </li>
 <li> <b>Llicència:</b> seleccionar una llicència pel dataset resultant i explicar el motiu de la seva selecció: </li>
 
-1. Released Under CC0: Public Domain License.
-2. Released Under CC BY-NC-SA 4.0 License.
-3.  Released Under CC BY-SA 4.0 License. 
-4. Database released under Open Database License, individual contents under Database Contents License.
+     1. Released Under CC0: Public Domain License.
+     2. Released Under CC BY-NC-SA 4.0 License.
+     3. Released Under CC BY-SA 4.0 License. 
+    4. Database released under Open Database License, individual contents under Database Contents License.
 
 <li> <b>Codi</b> amb el qual s'ha generat el dataset. </li>
 <li> <b>Publicar el dataset</b> en format CSV a Zenodo (obtenció del DOI) amb una breu descripció. </li>
