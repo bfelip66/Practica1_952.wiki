@@ -1,5 +1,5 @@
-Welcome to the Practica1_952 wiki!
-El grup de treball està format per Vicenç Pio Badia (vpio@uoc.edu) i Begoña Felip Bengochea (bfelip@uoc.edu).
+Benvinguts, benvingudes a la Practica1_952 wiki!
+
 # Pràctica 1: Web scraping
 
 ## Descripció
@@ -29,8 +29,8 @@ Les dades de la pàgina web analitzada són el registre de casos de COVID-19 rea
 
 ## Membres del grup de treball
 
-<li>Maria Begoña Felip. </li>
-<li>Vicenç Pio. </li>
+<li>Maria Begoña Felip  (bfelip@uoc.edu). </li>
+<li>Vicenç Pio (vpio@uoc.edu). </li>
 
 ## Bibliografia i referències digitals
 
