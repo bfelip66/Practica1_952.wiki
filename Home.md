@@ -6,9 +6,7 @@ Benvinguts, benvingudes a la Practica1_952 wiki!
 
 ### **Descripció**:
 
-La **Pràctica 1** es du a terme per a l'assignatura **Tipologia i cicle de vida de les dades**. 
-
-S'han d'analitzar, a través d'un cas pràctic, les dades rellevants per a aprendre a identificar-les i utilitzar les eines d’extracció de dades.
+La **Pràctica 1** es du a terme per a l'assignatura **Tipologia i cicle de vida de les dades**. S'han d'analitzar, a través d'un cas pràctic, les dades rellevants per a aprendre a identificar-les i utilitzar les eines d’extracció de dades.
 
 Hem triat una web de codi obert (Dades Obertes) de la Generalitat de Catalunya (http://governobert.gencat.cat/ca/dades_obertes/). 
 
@@ -29,7 +27,7 @@ L'objectiu d'aquesta activitat serà la creació d'un dataset a partir de les da
      1. Released Under CC0: Public Domain License.
      2. Released Under CC BY-NC-SA 4.0 License.
      3. Released Under CC BY-SA 4.0 License. 
-    4. Database released under Open Database License, individual contents under Database Contents License.
+     4. Database released under Open Database License, individual contents under Database Contents License.
 
 <li> <b>Codi</b> amb el qual s'ha generat el dataset. </li>
 <li> <b>Publicar el dataset</b> en format CSV a Zenodo (obtenció del DOI) amb una breu descripció. </li>
