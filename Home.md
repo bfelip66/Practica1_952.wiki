@@ -6,16 +6,16 @@ Benvinguts, benvingudes a la Practica1_952 wiki!
 
 ### **Descripció**:
 
-La **Pràctica 1** es du a terme per a l'assignatura **Tipologia i cicle de vida de les dades**. S'han d'analitzar, a través d'un cas pràctic, les dades rellevants per a aprendre a identificar-les i utilitzar les eines d’extracció de dades.
-
-Hem triat una web de codi obert (Dades Obertes) de la Generalitat de Catalunya (http://governobert.gencat.cat/ca/dades_obertes/). 
-
-L'objectiu d'aquesta activitat serà la creació d'un dataset a partir de les dades obtingudes mitjançant Web Scraping en la següent web: 
-(https://analisi.transparenciacatalunya.cat/Salut/Registre-de-casos-de-COVID-19-realitzats-a-Catalun/jj6z-iyrp/data), extreta de la web arrel Govern Obert de la Generalitat de Catalunya. Les dades de la pàgina web analitzada són el registre de casos de COVID-19 realitzats a Catalunya, per comarques.
+La **Pràctica 1** es du a terme per a l'assignatura **Tipologia i cicle de vida de les dades**.
 
 ### **Punts de la Pràctica**:
 
-<li> <b>Context</b> de recol·lecció de la informació. Per què el lloc web triat proporciona aquesta informació. </li>
+<li> <b>Context</b> de recol·lecció de la informació.</li>
+
+Hem triat una web de codi obert (Dades Obertes) de la Generalitat de Catalunya (http://governobert.gencat.cat/ca/dades_obertes/). La Generalitat de Catalunya ofereix un portal de dades d'accés públic, que permet pensar que és una bona opció per analitzar les dades obtingudes mitjançant Web Scraping.
+ixí doncs, l'objectiu concret d'aquesta activitat és la creació d'un dataset a partir de les dades obtingudes en la següent web: 
+(https://analisi.transparenciacatalunya.cat/Salut/Registre-de-casos-de-COVID-19-realitzats-a-Catalun/jj6z-iyrp/data), extreta de la web arrel Govern Obert de la Generalitat de Catalunya. Les dades de la pàgina web analitzada són el registre de casos de COVID-19 realitzats a Catalunya.
+
 <li> Definir un <b>títol descriptiu </b>pel dataset. </li>
 <li> <b>Descripció breu del dataset</b> que s'ha extret, lligada al títol. </li>
 <li> <b>Representació gràfica</b> amb un esquema o diagrama que identifiqui el dataset visualment i el projecte escollit. </li>
