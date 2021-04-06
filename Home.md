@@ -26,4 +26,4 @@ Així doncs, l'objectiu concret d'aquesta activitat és la creació d'un dataset
 
 <li> Subirats, L., Calvo, M. (2018). Web Scraping. Editorial UOC. </li>
 <li> Masip, D. El lenguaje Python. Editorial UOC. </li>
-<li> Tutorial de Github https://guides.github.com/activities/hello-world. </li>
+<li> Tutorial de Github https://guides.github.com/activities/hello-world </li>
