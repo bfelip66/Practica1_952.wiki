@@ -12,6 +12,11 @@ Hem triat una web de codi obert (Dades Obertes) de la Generalitat de Catalunya (
 Així doncs, l'objectiu concret d'aquesta activitat és la creació d'un dataset a partir de les dades obtingudes en la següent web: 
 (https://analisi.transparenciacatalunya.cat/Salut/Registre-de-casos-de-COVID-19-realitzats-a-Catalun/jj6z-iyrp/data), extreta de la web arrel Govern Obert de la Generalitat de Catalunya. Les dades de la pàgina web analitzada són el registre de casos de COVID-19 realitzats a Catalunya.
 
+### Descripció dels fitxers:
+
+<li> <b>web_scraper.py:</b> conté la implementació dels mètodes per obtenir un conjunt de dades de la web indicada anteriorment. Utilitza les llibreries BeautifulSoup i Selenium. </li>
+<li> <b>json_to_csv.py:</b> genera un fitxer en format CSV a partir del JSON obtingut del web scraping. Utilitza la llibreria Pandas. </li>
+
 ### **Membres del grup de treball**:
 
 <li>Maria Begoña Felip  (bfelip@uoc.edu). </li>
